@@ -1,0 +1,6 @@
+provider_installation {
+  dev_overrides {
+    "registry.terraform.io/snyk/snykuser" = "/Users/gwunleong/CursorProjects/snykuser-tf-provider"
+  }
+  direct {}
+}
